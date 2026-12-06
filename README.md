@@ -2,7 +2,7 @@
 
 ## Software Engineer Lead
 
-I create responsive, user-centric web solutions that combine elegant design with powerful functionality. Currently working as a Developer at Echoess, building comprehensive learning platforms with modern web technologies.
+I create responsive, user-centric web solutions that combine elegant design with powerful functionality. Currently leading engineering at GoRocky, building a doctor-guided online clinic for men's health in the Philippines.
 
 ### My Portfolio
 
@@ -10,10 +10,12 @@ Check out my [portfolio 💻](https://chris-melvin.vercel.app/)
 
 ### 🔭 Work Experience
 
-- **Developer at Echoess** (2024 - Present)
+- **Software Engineer Lead at GoRocky** (2025 - Present)
 
-  - Developing comprehensive learning platforms using Next.js, Supabase, and Tailwind CSS
-  - Implementing advanced educational technologies for enhanced student engagement
+  - Lead development of the GoRocky platform: patient site, staff admin and CRM, API, and background services
+  - Built the internal ERP (NestJS backend and web UI) with data integrations for Shopify orders and Facebook/Google ads
+  - Built GoForms, a dynamic medical assessment form system with access control and analytics
+  - Set up the company data warehouse (Airflow ELT) and internal tools for operations and marketing
 
 - **Software Developer at Prosperna** (2022 - 2024)
   - Designed and maintained responsive UI for e-commerce platforms
@@ -23,8 +25,9 @@ Check out my [portfolio 💻](https://chris-melvin.vercel.app/)
 
 - **Frontend**: React.js, Next.js, TypeScript
 - **Styling**: Tailwind CSS, CSS3
-- **Database**: PostgreSQL
-- **Other**: JAMStack, REST APIs
+- **Backend**: Node.js, NestJS
+- **Database**: PostgreSQL, Supabase
+- **Other**: AWS, Airflow, REST APIs
 
 ### 🚀 Featured Projects
 
@@ -33,10 +36,6 @@ Check out my [portfolio 💻](https://chris-melvin.vercel.app/)
 A UI library for building beautiful and responsive web applications
 
 - [View Code](https://github.com/chris-melvin/framestackui)
-
-#### [Echoess](https://echoess.xyz/)
-
-A comprehensive learning platform built with Next.js, Supabase, and Tailwind CSS
 
 #### [Trackr](https://trackr-rosy.vercel.app/)
 
